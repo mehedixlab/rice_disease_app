@@ -175,7 +175,6 @@ class _HomeScreenState extends State<HomeScreen> {
       _isLoading = true;
     });
 
-    // আপনার দেওয়া সঠিক লিংকটি এখানে বসানো হয়েছে
     var uri = Uri.parse("https://n4m4q4kw-8000.inc1.devtunnels.ms/predict"); 
     
     var request = http.MultipartRequest("POST", uri);
